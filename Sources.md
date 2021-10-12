@@ -6,11 +6,11 @@ Dev:
 
 Emissions:
 
-[energimyndigheten](http://www.energimyndigheten.se/fornybart/hallbarhetskriterier/drivmedelslagen/vaxthusgasutslapp)
+[Energimyndigheten](http://www.energimyndigheten.se/fornybart/hallbarhetskriterier/drivmedelslagen/vaxthusgasutslapp)
 
-[klimatkalkyl](https://www.norrkoping.se/download/18.305515b6163cc7000a81a3a/1530177899083/Bilaga%2023.%20Klimatkalkyl.pdf)
+[Klimatkalkyl Norrköping](https://www.norrkoping.se/download/18.305515b6163cc7000a81a3a/1530177899083/Bilaga%2023.%20Klimatkalkyl.pdf)
 
-[Klimatperspektiv](https://skanetrafiken.varumarkesmanual.se/sv/hallbarhet/perspektiv-pa-hallbarhet)
+[Klimatperspektiv Skånetrafiken](https://skanetrafiken.varumarkesmanual.se/sv/hallbarhet/perspektiv-pa-hallbarhet)
 
 [Carbon efficient travel](https://greenadventurestravel.com/Features/Carbon-efficient-travel.html)
 
